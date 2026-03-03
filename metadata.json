@@ -1,0 +1,5 @@
+{
+  "name": "Anime Mirror",
+  "description": "Transform your live photos into classic 80s-90s Japanese anime frames using AI.",
+  "requestFramePermissions": ["camera"]
+}
